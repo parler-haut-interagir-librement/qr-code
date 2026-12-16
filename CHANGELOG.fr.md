@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=5e3a0996cb2fd8a10c23f2e21ec1cfab477aa38cfc95a08532a9785eb4871441 -->
+<!-- phil-dev source-sha256=523cd3dbeb7c2639dd62269888222b452a9f84226a664e6ab39a749fba6e8d44 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -8,9 +8,14 @@ Tous les changements notables de `phil/qr-code` sont consignés dans ce fichier.
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/), et les versions suivent le
 [versionnage sémantique](https://semver.org/).
 
-## Non publié
+## 0.1.3-alpha - 2026-12-16
 
-La prochaine version est la 0.1.2-alpha.
+### Sécurité
+
+- Exige `phil/email-address` 0.1.1-alpha, sa dernière version de sécurité ; les versions antérieures ne sont plus
+  acceptées.
+
+## 0.1.2-alpha - 2026-12-08
 
 ### Sécurité
 
